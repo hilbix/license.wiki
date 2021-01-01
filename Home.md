@@ -14,7 +14,7 @@ But, by law, you must state the liceses, right?  All of them, right?  And with m
 
 ## Example
 
-Even the smallest Android App has several 1 MB of license information attached these days.
+Even the smallest Android App has several MB of license information attached these days.
 And most (if not all) licenses require, that you attach these licenses to your program somehow.
 
 Why so many?  This is because Android is not one monolithic block of code.  It is made up of modules.
